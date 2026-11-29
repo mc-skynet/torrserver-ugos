@@ -1,0 +1,48 @@
+name: Build and release UGOS package
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['apps.json', '**/*.md']
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      upstream_tag:
+        description: Exact stable upstream tag
+        required: true
+        default: MatriX.152
+        type: string
+      build_number:
+        description: Build number from 1 to 9999
+        required: true
+        default: '1'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ugos-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      UPSTREAM_TAG: ${{ inputs.upstream_tag }}
+      BUILD_NUMBER: ${{ inputs.build_number }}
+    steps:
+      - name: Check out packaging source
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Install the pinned Linux AMD64 SDK
+        run: |
+          scripts/install-sdk.sh "$RUNNER_TEMP/ugcli"
+          echo "UGCLI=$RUNNER_TEMP/ugcli" >> "$GITHUB_ENV"
+      - name: Verify runtime and process GitHub Releases
+        run: python3 scripts/release.py

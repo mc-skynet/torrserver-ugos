@@ -1,0 +1,23 @@
+services:
+  torrserver:
+    image: ghcr.io/yourok/torrserver:matrix.152
+    pull_policy: never
+    restart: unless-stopped
+    ports:
+      - "8090:8090/tcp"
+    volumes:
+      - "${DATA_PATH}:/opt/ts"
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        umask 077
+        mkdir -p /opt/ts/config /opt/ts/logs /opt/ts/torrents /opt/ts/cache
+        set -- --path /opt/ts/config --port 8090 --logpath /opt/ts/logs/torrserver.log --torrentsdir /opt/ts/torrents
+        if [ -e /opt/ts/config/accs.db ]; then
+          set -- "$$@" --httpauth
+        fi
+        exec /usr/bin/torrserver "$$@"
+networks:
+  default:
+    driver: bridge
