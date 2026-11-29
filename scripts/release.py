@@ -91,18 +91,32 @@ def github_release(repo, tag, version, current, workspace):
     if current and complete(current, version):
         return current
 
+    if not os.environ.get("UGCLI"):
+        sdk = Path(os.environ["RUNNER_TEMP"]) / "ugcli"
+        run(str(ROOT / "scripts/install-sdk.sh"), str(sdk))
+        os.environ["UGCLI"] = str(sdk)
     result = workspace / "verified-package"
     run(sys.executable, str(ROOT / "scripts/build.py"), "--tag", tag,
         "--build", str(version_key(version)[3]), "--output", str(result))
     run(sys.executable, str(ROOT / "scripts/test_runtime.py"), str(result))
     release_tag = f"upk-{version}"
     if not current:
-        run(
-            "gh", "release", "create", release_tag, "--draft", "--title", f"TorrServer {tag} · UGOS {version}",
-            "--target", os.environ["GITHUB_SHA"], "--notes-file", str(result / "upstream-release-notes.md"),
-        )
-        current = next(item for item in page_all(f"repos/{repo}/releases?per_page=100")
-                       if item["tag_name"] == release_tag)
+        request = {
+            "tag_name": release_tag,
+            "name": f"TorrServer {tag} · UGOS {version}",
+            "target_commitish": os.environ["GITHUB_SHA"],
+            "body": (result / "upstream-release-notes.md").read_text(),
+            "draft": True,
+        }
+        current = json.loads(output("gh", "api", "--method", "POST",
+                                    f"repos/{repo}/releases", "--input", "-",
+                                    input=json.dumps(request)))
+        for _ in range(6):
+            if any(item["id"] == current["id"] for item in page_all(f"repos/{repo}/releases?per_page=100")):
+                break
+            time.sleep(2)
+        else:
+            raise RuntimeError(f"New draft {current['id']} has not propagated yet")
     if not current["draft"]:
         raise RuntimeError(f"Public release {release_tag} is incomplete")
     pending = sorted(ASSETS - {"build-info.json"}) + [package_name(version)]
@@ -240,7 +254,7 @@ def main():
                 publish_if_approved(repo, release, tag, approvals, workspace)
             except Exception as error:
                 failures.append(version)
-                summary(f"{tag} / {version} is eligible for retry. {error}")
+                summary(f"{tag} / {version} is eligible for retry. {type(error).__name__}: {error}")
             finally:
                 shutil.rmtree(workspace)
         refresh_catalog(repo, branch, page_all(f"repos/{repo}/releases?per_page=100"), root)

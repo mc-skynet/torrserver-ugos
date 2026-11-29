@@ -40,9 +40,5 @@ jobs:
     steps:
       - name: Check out packaging source
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-      - name: Install the pinned Linux AMD64 SDK
-        run: |
-          scripts/install-sdk.sh "$RUNNER_TEMP/ugcli"
-          echo "UGCLI=$RUNNER_TEMP/ugcli" >> "$GITHUB_ENV"
       - name: Verify runtime and process GitHub Releases
         run: python3 scripts/release.py
