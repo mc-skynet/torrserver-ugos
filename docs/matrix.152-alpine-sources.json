@@ -1,0 +1,746 @@
+{
+  "upstream_tag": "MatriX.152",
+  "image_digest": "sha256:6f753135c7fe73a32decd3e05ef0edbcc89bbcf08819ea1b645ce343c23df35b",
+  "alpine_version": "3.24.4",
+  "ffmpeg_source": {
+    "url": "https://ffmpeg.org/releases/ffmpeg-8.1.3.tar.xz",
+    "sha512": "acc7dbacde58c91bbc4a86fa589d317515d40bc9bc1ca5f9c020034bb54bf3c8cd61ed70ce437b962bd50332ea8378b3ad52da1942cfdb29e380c33a90d2f0c1"
+  },
+  "alpine_origins": {
+    "alpine-base": {
+      "installed_versions": [
+        "3.24.4-r0"
+      ],
+      "aports_commit": "105b835acd9971b9770fb61f5a1ddcc133c180dc",
+      "recipe": "https://github.com/alpinelinux/aports/tree/105b835acd9971b9770fb61f5a1ddcc133c180dc/main/alpine-base"
+    },
+    "alpine-baselayout": {
+      "installed_versions": [
+        "3.7.2-r1"
+      ],
+      "aports_commit": "60a7585bbab2fa0f762504eb617dbca90216e31f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/60a7585bbab2fa0f762504eb617dbca90216e31f/main/alpine-baselayout"
+    },
+    "alpine-keys": {
+      "installed_versions": [
+        "2.6-r0"
+      ],
+      "aports_commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+      "recipe": "https://github.com/alpinelinux/aports/tree/b9f23becced4d7b3ccc0fa0f28530243ccd314a0/main/alpine-keys"
+    },
+    "alsa-lib": {
+      "installed_versions": [
+        "1.2.15.3-r0"
+      ],
+      "aports_commit": "2939b0cfc6acaf6eeb012f4e371d46c537d4e9f9",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2939b0cfc6acaf6eeb012f4e371d46c537d4e9f9/main/alsa-lib"
+    },
+    "aom": {
+      "installed_versions": [
+        "3.14.1-r0"
+      ],
+      "aports_commit": "ca6a710df98ad5e2b596cf06b44cd82a5ceefc4e",
+      "recipe": "https://github.com/alpinelinux/aports/tree/ca6a710df98ad5e2b596cf06b44cd82a5ceefc4e/main/aom"
+    },
+    "apk-tools": {
+      "installed_versions": [
+        "3.0.9-r0"
+      ],
+      "aports_commit": "13685e8f2cf1c103cbba2fb9efcfcf19f4918df0",
+      "recipe": "https://github.com/alpinelinux/aports/tree/13685e8f2cf1c103cbba2fb9efcfcf19f4918df0/main/apk-tools"
+    },
+    "brotli": {
+      "installed_versions": [
+        "1.2.1-r0"
+      ],
+      "aports_commit": "8313352127992a9d82e2c2024494f6c38a4dffb4",
+      "recipe": "https://github.com/alpinelinux/aports/tree/8313352127992a9d82e2c2024494f6c38a4dffb4/main/brotli"
+    },
+    "busybox": {
+      "installed_versions": [
+        "1.37.0-r31"
+      ],
+      "aports_commit": "c3ef5d10e6ef6528852c51f0564963e2f8c1be19",
+      "recipe": "https://github.com/alpinelinux/aports/tree/c3ef5d10e6ef6528852c51f0564963e2f8c1be19/main/busybox"
+    },
+    "bzip2": {
+      "installed_versions": [
+        "1.0.8-r6"
+      ],
+      "aports_commit": "33283848034c9885d984c8e8697c645c57324938",
+      "recipe": "https://github.com/alpinelinux/aports/tree/33283848034c9885d984c8e8697c645c57324938/main/bzip2"
+    },
+    "ca-certificates": {
+      "installed_versions": [
+        "20261020-r0"
+      ],
+      "aports_commit": "e78f5987166c6ffbe23f6472e2e8f040298fe2da",
+      "recipe": "https://github.com/alpinelinux/aports/tree/e78f5987166c6ffbe23f6472e2e8f040298fe2da/main/ca-certificates"
+    },
+    "cjson": {
+      "installed_versions": [
+        "1.7.19-r1"
+      ],
+      "aports_commit": "635e41d25a7606d9f72c0ea5be747f133e7baa9d",
+      "recipe": "https://github.com/alpinelinux/aports/tree/635e41d25a7606d9f72c0ea5be747f133e7baa9d/main/cjson"
+    },
+    "dav1d": {
+      "installed_versions": [
+        "1.5.3-r0"
+      ],
+      "aports_commit": "6a13170ddff8fdf27712aa7d0e5437aa2407ff56",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6a13170ddff8fdf27712aa7d0e5437aa2407ff56/main/dav1d"
+    },
+    "dbus": {
+      "installed_versions": [
+        "1.16.2-r2"
+      ],
+      "aports_commit": "0dac2d7bf76016e3bb78ccc734edbb157a1d4b51",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0dac2d7bf76016e3bb78ccc734edbb157a1d4b51/main/dbus"
+    },
+    "expat": {
+      "installed_versions": [
+        "2.10.0-r0"
+      ],
+      "aports_commit": "af0fa42036cd6e626768c0d65fddaa1d1b30cf21",
+      "recipe": "https://github.com/alpinelinux/aports/tree/af0fa42036cd6e626768c0d65fddaa1d1b30cf21/main/expat"
+    },
+    "ffmpeg": {
+      "installed_versions": [
+        "8.1.3-r0"
+      ],
+      "aports_commit": "66cae15cc19799ecaefa1ba9b131aeba0e5f7a86",
+      "recipe": "https://github.com/alpinelinux/aports/tree/66cae15cc19799ecaefa1ba9b131aeba0e5f7a86/community/ffmpeg"
+    },
+    "flac": {
+      "installed_versions": [
+        "1.4.3-r2"
+      ],
+      "aports_commit": "253ee9b07f7696cc02f7dda9df81793e506a6c2d",
+      "recipe": "https://github.com/alpinelinux/aports/tree/253ee9b07f7696cc02f7dda9df81793e506a6c2d/main/flac"
+    },
+    "fontconfig": {
+      "installed_versions": [
+        "2.17.1-r1"
+      ],
+      "aports_commit": "07061cb5a28861b108b09adc09ebd4fd962e549f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/07061cb5a28861b108b09adc09ebd4fd962e549f/main/fontconfig"
+    },
+    "freetype": {
+      "installed_versions": [
+        "2.14.3-r0"
+      ],
+      "aports_commit": "ad16b0afc1a315c4095a75ff72ebbe3cfa29b671",
+      "recipe": "https://github.com/alpinelinux/aports/tree/ad16b0afc1a315c4095a75ff72ebbe3cfa29b671/main/freetype"
+    },
+    "fribidi": {
+      "installed_versions": [
+        "1.0.16-r3"
+      ],
+      "aports_commit": "5c9b8291bfb31116907f54dad1c7e03fec51eddb",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5c9b8291bfb31116907f54dad1c7e03fec51eddb/main/fribidi"
+    },
+    "gcc": {
+      "installed_versions": [
+        "15.2.0-r5"
+      ],
+      "aports_commit": "423a8ad043d07f2c7546c8ec3e2b0384cda360ae",
+      "recipe": "https://github.com/alpinelinux/aports/tree/423a8ad043d07f2c7546c8ec3e2b0384cda360ae/main/gcc"
+    },
+    "gettext": {
+      "installed_versions": [
+        "1.0-r0"
+      ],
+      "aports_commit": "a0b12dbf67fb047e79a1b76c6dfe6f2904d0d391",
+      "recipe": "https://github.com/alpinelinux/aports/tree/a0b12dbf67fb047e79a1b76c6dfe6f2904d0d391/main/gettext"
+    },
+    "glib": {
+      "installed_versions": [
+        "2.88.1-r1"
+      ],
+      "aports_commit": "bd96e2db11c9ba7d7795454d16af620d577614c7",
+      "recipe": "https://github.com/alpinelinux/aports/tree/bd96e2db11c9ba7d7795454d16af620d577614c7/main/glib"
+    },
+    "glslang": {
+      "installed_versions": [
+        "1.4.341.0-r0"
+      ],
+      "aports_commit": "805ebd1e54659ce36afdb54d3eb38efd072dbf00",
+      "recipe": "https://github.com/alpinelinux/aports/tree/805ebd1e54659ce36afdb54d3eb38efd072dbf00/main/glslang"
+    },
+    "graphite2": {
+      "installed_versions": [
+        "1.3.14-r6"
+      ],
+      "aports_commit": "0016c47e531622da02431c8958156d300ba3ec12",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0016c47e531622da02431c8958156d300ba3ec12/main/graphite2"
+    },
+    "harfbuzz": {
+      "installed_versions": [
+        "13.2.1-r0"
+      ],
+      "aports_commit": "0e23da21a00fc68f2e5ddc352354a9d11d12ee24",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0e23da21a00fc68f2e5ddc352354a9d11d12ee24/main/harfbuzz"
+    },
+    "highway": {
+      "installed_versions": [
+        "1.3.0-r0"
+      ],
+      "aports_commit": "880de784cce25ae5d10a1b63b05e8c30f6d1b61a",
+      "recipe": "https://github.com/alpinelinux/aports/tree/880de784cce25ae5d10a1b63b05e8c30f6d1b61a/community/highway"
+    },
+    "hwdata": {
+      "installed_versions": [
+        "0.408-r0"
+      ],
+      "aports_commit": "6f27b0b36ae7a3874f59cedf8c361b4016ee30ac",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6f27b0b36ae7a3874f59cedf8c361b4016ee30ac/main/hwdata"
+    },
+    "json-c": {
+      "installed_versions": [
+        "0.18-r1"
+      ],
+      "aports_commit": "8e0faa63c91abd41feb359ce5fe4299a88a57ef1",
+      "recipe": "https://github.com/alpinelinux/aports/tree/8e0faa63c91abd41feb359ce5fe4299a88a57ef1/main/json-c"
+    },
+    "lame": {
+      "installed_versions": [
+        "3.100-r5"
+      ],
+      "aports_commit": "ffd76e0bae9921b604c4d3fab6e236e6c7b4039a",
+      "recipe": "https://github.com/alpinelinux/aports/tree/ffd76e0bae9921b604c4d3fab6e236e6c7b4039a/main/lame"
+    },
+    "lcms2": {
+      "installed_versions": [
+        "2.19-r0"
+      ],
+      "aports_commit": "b103184b887bd33a5672484a96704363084b2901",
+      "recipe": "https://github.com/alpinelinux/aports/tree/b103184b887bd33a5672484a96704363084b2901/main/lcms2"
+    },
+    "libass": {
+      "installed_versions": [
+        "0.17.4-r1"
+      ],
+      "aports_commit": "18b069a4afa2e455d2e4fe5e5bc7565855c09f96",
+      "recipe": "https://github.com/alpinelinux/aports/tree/18b069a4afa2e455d2e4fe5e5bc7565855c09f96/community/libass"
+    },
+    "libasyncns": {
+      "installed_versions": [
+        "0.8-r5"
+      ],
+      "aports_commit": "a9e2a2dc46f377eb25884f7fea9834492de7f518",
+      "recipe": "https://github.com/alpinelinux/aports/tree/a9e2a2dc46f377eb25884f7fea9834492de7f518/community/libasyncns"
+    },
+    "libbluray": {
+      "installed_versions": [
+        "1.4.0-r0"
+      ],
+      "aports_commit": "7d7242f055a0d08650c36930a6a361366426c3b0",
+      "recipe": "https://github.com/alpinelinux/aports/tree/7d7242f055a0d08650c36930a6a361366426c3b0/community/libbluray"
+    },
+    "libbsd": {
+      "installed_versions": [
+        "0.12.2-r0"
+      ],
+      "aports_commit": "02365e78d654a7beb23fd35d7d69f4a649009ede",
+      "recipe": "https://github.com/alpinelinux/aports/tree/02365e78d654a7beb23fd35d7d69f4a649009ede/main/libbsd"
+    },
+    "libdovi": {
+      "installed_versions": [
+        "3.3.2-r0"
+      ],
+      "aports_commit": "80739e9ec0682399ed55876d26966ea77d6242fb",
+      "recipe": "https://github.com/alpinelinux/aports/tree/80739e9ec0682399ed55876d26966ea77d6242fb/community/libdovi"
+    },
+    "libdrm": {
+      "installed_versions": [
+        "2.4.134-r0"
+      ],
+      "aports_commit": "2015800769b781bef45917b668d10bffe2ac538f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2015800769b781bef45917b668d10bffe2ac538f/main/libdrm"
+    },
+    "libdvdcss": {
+      "installed_versions": [
+        "1.4.3-r0"
+      ],
+      "aports_commit": "3add37f3a9a86b35717f2cf7187158d28b328c2b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/3add37f3a9a86b35717f2cf7187158d28b328c2b/community/libdvdcss"
+    },
+    "libdvdnav": {
+      "installed_versions": [
+        "6.1.1-r1"
+      ],
+      "aports_commit": "be0f852b928313f12250ef38f4f68e62f73308cc",
+      "recipe": "https://github.com/alpinelinux/aports/tree/be0f852b928313f12250ef38f4f68e62f73308cc/community/libdvdnav"
+    },
+    "libdvdread": {
+      "installed_versions": [
+        "6.1.3-r2"
+      ],
+      "aports_commit": "4f8157b2e125ac222cade929bb25bda16305fefc",
+      "recipe": "https://github.com/alpinelinux/aports/tree/4f8157b2e125ac222cade929bb25bda16305fefc/community/libdvdread"
+    },
+    "libeconf": {
+      "installed_versions": [
+        "0.8.3-r0"
+      ],
+      "aports_commit": "62db33049768522f381410614d59c7d732f72c3a",
+      "recipe": "https://github.com/alpinelinux/aports/tree/62db33049768522f381410614d59c7d732f72c3a/main/libeconf"
+    },
+    "libffi": {
+      "installed_versions": [
+        "3.5.2-r1"
+      ],
+      "aports_commit": "2c2a7bb4a8b16066834e90402567b2c19403a790",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2c2a7bb4a8b16066834e90402567b2c19403a790/main/libffi"
+    },
+    "libjpeg-turbo": {
+      "installed_versions": [
+        "3.1.3-r0"
+      ],
+      "aports_commit": "5fe6bebf850fc964a8525c81548397c39cb6f7cd",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5fe6bebf850fc964a8525c81548397c39cb6f7cd/main/libjpeg-turbo"
+    },
+    "libjxl": {
+      "installed_versions": [
+        "0.11.2-r1"
+      ],
+      "aports_commit": "9ec8d4495d91ae682e932d82d9b1218aaff453e0",
+      "recipe": "https://github.com/alpinelinux/aports/tree/9ec8d4495d91ae682e932d82d9b1218aaff453e0/community/libjxl"
+    },
+    "libmd": {
+      "installed_versions": [
+        "1.2.0-r0"
+      ],
+      "aports_commit": "87b78bc6890645c317d3167bdbb0187502d0cda9",
+      "recipe": "https://github.com/alpinelinux/aports/tree/87b78bc6890645c317d3167bdbb0187502d0cda9/main/libmd"
+    },
+    "libogg": {
+      "installed_versions": [
+        "1.3.6-r0"
+      ],
+      "aports_commit": "c17e8cd839de47006a648ae64294616569946b3f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/c17e8cd839de47006a648ae64294616569946b3f/main/libogg"
+    },
+    "libopenmpt": {
+      "installed_versions": [
+        "0.8.10-r0"
+      ],
+      "aports_commit": "58a88f3b7c7e5c38176ddb290e34b33a01fff748",
+      "recipe": "https://github.com/alpinelinux/aports/tree/58a88f3b7c7e5c38176ddb290e34b33a01fff748/community/libopenmpt"
+    },
+    "libpciaccess": {
+      "installed_versions": [
+        "0.19-r0"
+      ],
+      "aports_commit": "d5de88aad8098d25c1b9e53d4ca5e6ff6c90e234",
+      "recipe": "https://github.com/alpinelinux/aports/tree/d5de88aad8098d25c1b9e53d4ca5e6ff6c90e234/main/libpciaccess"
+    },
+    "libplacebo": {
+      "installed_versions": [
+        "7.360.1-r0"
+      ],
+      "aports_commit": "ce0bd206278044a400beea5ebc757fa9988712a8",
+      "recipe": "https://github.com/alpinelinux/aports/tree/ce0bd206278044a400beea5ebc757fa9988712a8/community/libplacebo"
+    },
+    "libpng": {
+      "installed_versions": [
+        "1.6.59-r0"
+      ],
+      "aports_commit": "8f222b50cd6e31c83f7dd69ab7c00e7471e11d4b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/8f222b50cd6e31c83f7dd69ab7c00e7471e11d4b/main/libpng"
+    },
+    "librist": {
+      "installed_versions": [
+        "0.2.15-r0"
+      ],
+      "aports_commit": "d9adfca901be95a0c4203f2770ee9730b47db3a6",
+      "recipe": "https://github.com/alpinelinux/aports/tree/d9adfca901be95a0c4203f2770ee9730b47db3a6/community/librist"
+    },
+    "libsndfile": {
+      "installed_versions": [
+        "1.2.2-r2"
+      ],
+      "aports_commit": "3acdcc403bf369664fa1f448972400bc9e79cb98",
+      "recipe": "https://github.com/alpinelinux/aports/tree/3acdcc403bf369664fa1f448972400bc9e79cb98/main/libsndfile"
+    },
+    "libsodium": {
+      "installed_versions": [
+        "1.0.22-r0"
+      ],
+      "aports_commit": "43738991b7e88248fb76a2009103a27e0b52b2ee",
+      "recipe": "https://github.com/alpinelinux/aports/tree/43738991b7e88248fb76a2009103a27e0b52b2ee/main/libsodium"
+    },
+    "libsrt": {
+      "installed_versions": [
+        "1.5.3-r1"
+      ],
+      "aports_commit": "2d9f0a6490c47e67a952cab2584fb5ae0531094f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2d9f0a6490c47e67a952cab2584fb5ae0531094f/community/libsrt"
+    },
+    "libssh": {
+      "installed_versions": [
+        "0.12.2-r0"
+      ],
+      "aports_commit": "16037a8794a4aab8a46dbf64ef11a9c5f6ce4d4a",
+      "recipe": "https://github.com/alpinelinux/aports/tree/16037a8794a4aab8a46dbf64ef11a9c5f6ce4d4a/community/libssh"
+    },
+    "libtheora": {
+      "installed_versions": [
+        "1.2.0-r1"
+      ],
+      "aports_commit": "5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1/main/libtheora"
+    },
+    "libtool": {
+      "installed_versions": [
+        "2.6.0-r1"
+      ],
+      "aports_commit": "21b05914806e37e3e9de9d1e5a037fc688cbebd6",
+      "recipe": "https://github.com/alpinelinux/aports/tree/21b05914806e37e3e9de9d1e5a037fc688cbebd6/main/libtool"
+    },
+    "libudfread": {
+      "installed_versions": [
+        "1.2.0-r1"
+      ],
+      "aports_commit": "5c9b8291bfb31116907f54dad1c7e03fec51eddb",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5c9b8291bfb31116907f54dad1c7e03fec51eddb/community/libudfread"
+    },
+    "libunibreak": {
+      "installed_versions": [
+        "6.1-r0"
+      ],
+      "aports_commit": "80739e9ec0682399ed55876d26966ea77d6242fb",
+      "recipe": "https://github.com/alpinelinux/aports/tree/80739e9ec0682399ed55876d26966ea77d6242fb/community/libunibreak"
+    },
+    "libva": {
+      "installed_versions": [
+        "2.23.0-r0"
+      ],
+      "aports_commit": "217e378f7609433dab89ca791cf5dd01f59a5667",
+      "recipe": "https://github.com/alpinelinux/aports/tree/217e378f7609433dab89ca791cf5dd01f59a5667/main/libva"
+    },
+    "libvdpau": {
+      "installed_versions": [
+        "1.5-r4"
+      ],
+      "aports_commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6bd45b53fb316dc01bda59f5feaf1e127eb64f22/main/libvdpau"
+    },
+    "libvorbis": {
+      "installed_versions": [
+        "1.3.7-r2"
+      ],
+      "aports_commit": "fc95c59998285564fbcb0bfb2443898c62e10171",
+      "recipe": "https://github.com/alpinelinux/aports/tree/fc95c59998285564fbcb0bfb2443898c62e10171/main/libvorbis"
+    },
+    "libvpl": {
+      "installed_versions": [
+        "2.15.0-r1"
+      ],
+      "aports_commit": "2e2021aad988dd19d406417769222a8ed9171522",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2e2021aad988dd19d406417769222a8ed9171522/community/libvpl"
+    },
+    "libvpx": {
+      "installed_versions": [
+        "1.15.2-r1"
+      ],
+      "aports_commit": "c4a9322622d7178e31e297af8edd72c1410ad044",
+      "recipe": "https://github.com/alpinelinux/aports/tree/c4a9322622d7178e31e297af8edd72c1410ad044/community/libvpx"
+    },
+    "libwebp": {
+      "installed_versions": [
+        "1.6.0-r0"
+      ],
+      "aports_commit": "af8b48fabd19b69b00f5efe192f461896a38cf74",
+      "recipe": "https://github.com/alpinelinux/aports/tree/af8b48fabd19b69b00f5efe192f461896a38cf74/main/libwebp"
+    },
+    "libx11": {
+      "installed_versions": [
+        "1.8.14-r0"
+      ],
+      "aports_commit": "e129d974905f6cf078e41390b58241a73519f572",
+      "recipe": "https://github.com/alpinelinux/aports/tree/e129d974905f6cf078e41390b58241a73519f572/main/libx11"
+    },
+    "libxau": {
+      "installed_versions": [
+        "1.0.12-r0"
+      ],
+      "aports_commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6bd45b53fb316dc01bda59f5feaf1e127eb64f22/main/libxau"
+    },
+    "libxcb": {
+      "installed_versions": [
+        "1.17.0-r2"
+      ],
+      "aports_commit": "5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1/main/libxcb"
+    },
+    "libxdmcp": {
+      "installed_versions": [
+        "1.1.5-r1"
+      ],
+      "aports_commit": "614e9166706cec427fc3d907b8d981390a42e088",
+      "recipe": "https://github.com/alpinelinux/aports/tree/614e9166706cec427fc3d907b8d981390a42e088/main/libxdmcp"
+    },
+    "libxext": {
+      "installed_versions": [
+        "1.3.7-r0"
+      ],
+      "aports_commit": "4ec252fa3e6e8edf16d0d6da3fe6dd39e2263942",
+      "recipe": "https://github.com/alpinelinux/aports/tree/4ec252fa3e6e8edf16d0d6da3fe6dd39e2263942/main/libxext"
+    },
+    "libxfixes": {
+      "installed_versions": [
+        "6.0.2-r0"
+      ],
+      "aports_commit": "9d33b3af389f39ad78c80e3274aaf5adbbdb8150",
+      "recipe": "https://github.com/alpinelinux/aports/tree/9d33b3af389f39ad78c80e3274aaf5adbbdb8150/main/libxfixes"
+    },
+    "libxml2": {
+      "installed_versions": [
+        "2.13.9-r2"
+      ],
+      "aports_commit": "f1bd5b6767a0e7fdda380c95138a1c938eb6e102",
+      "recipe": "https://github.com/alpinelinux/aports/tree/f1bd5b6767a0e7fdda380c95138a1c938eb6e102/main/libxml2"
+    },
+    "lilv": {
+      "installed_versions": [
+        "0.24.26-r1"
+      ],
+      "aports_commit": "d70e64dd3579040a499625eddc453a5380df31f8",
+      "recipe": "https://github.com/alpinelinux/aports/tree/d70e64dd3579040a499625eddc453a5380df31f8/community/lilv"
+    },
+    "mbedtls3": {
+      "installed_versions": [
+        "3.6.8-r0"
+      ],
+      "aports_commit": "6080c9a477494fecff4193db24e78d13c7a0d135",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6080c9a477494fecff4193db24e78d13c7a0d135/community/mbedtls3"
+    },
+    "mpg123": {
+      "installed_versions": [
+        "1.33.5-r0"
+      ],
+      "aports_commit": "017919108b432743fd6862fb290980809c9cf60f",
+      "recipe": "https://github.com/alpinelinux/aports/tree/017919108b432743fd6862fb290980809c9cf60f/main/mpg123"
+    },
+    "musl": {
+      "installed_versions": [
+        "1.2.6-r3"
+      ],
+      "aports_commit": "8f79d39391b46d6dbf1800fb68b8212a21d5ee2e",
+      "recipe": "https://github.com/alpinelinux/aports/tree/8f79d39391b46d6dbf1800fb68b8212a21d5ee2e/main/musl"
+    },
+    "numactl": {
+      "installed_versions": [
+        "2.0.19-r0"
+      ],
+      "aports_commit": "ac972e48bfad3673dd72e92890f04ffd879215be",
+      "recipe": "https://github.com/alpinelinux/aports/tree/ac972e48bfad3673dd72e92890f04ffd879215be/main/numactl"
+    },
+    "openssl": {
+      "installed_versions": [
+        "3.5.9-r0"
+      ],
+      "aports_commit": "29b9ec24b1b5b39aeef51fa2a044210e2ec5258e",
+      "recipe": "https://github.com/alpinelinux/aports/tree/29b9ec24b1b5b39aeef51fa2a044210e2ec5258e/main/openssl"
+    },
+    "opus": {
+      "installed_versions": [
+        "1.6.1-r0"
+      ],
+      "aports_commit": "6664b23b1c7a2d0887ff2cb0edc93fccb1474c8b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/6664b23b1c7a2d0887ff2cb0edc93fccb1474c8b/main/opus"
+    },
+    "orc": {
+      "installed_versions": [
+        "0.4.41-r0"
+      ],
+      "aports_commit": "35fe4add84d7a6b772d1780cc3e3d7b4ab337bd3",
+      "recipe": "https://github.com/alpinelinux/aports/tree/35fe4add84d7a6b772d1780cc3e3d7b4ab337bd3/main/orc"
+    },
+    "pax-utils": {
+      "installed_versions": [
+        "1.3.9-r1"
+      ],
+      "aports_commit": "c61801eeacb3ffcd9c2025b09e402153bb93fb39",
+      "recipe": "https://github.com/alpinelinux/aports/tree/c61801eeacb3ffcd9c2025b09e402153bb93fb39/main/pax-utils"
+    },
+    "pcre2": {
+      "installed_versions": [
+        "10.49-r0"
+      ],
+      "aports_commit": "3d497cbb3217749c4fb85f90f3b6f7908b0c1f95",
+      "recipe": "https://github.com/alpinelinux/aports/tree/3d497cbb3217749c4fb85f90f3b6f7908b0c1f95/main/pcre2"
+    },
+    "pulseaudio": {
+      "installed_versions": [
+        "17.0-r7"
+      ],
+      "aports_commit": "e4821ce2dcff6f6918f0c32b3f5d9573887c4c6b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/e4821ce2dcff6f6918f0c32b3f5d9573887c4c6b/community/pulseaudio"
+    },
+    "rav1e": {
+      "installed_versions": [
+        "0.8.1-r0"
+      ],
+      "aports_commit": "0f7061c11f34e1653f80475dd8e8917016fe4634",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0f7061c11f34e1653f80475dd8e8917016fe4634/community/rav1e"
+    },
+    "serd": {
+      "installed_versions": [
+        "0.32.8-r0"
+      ],
+      "aports_commit": "72f72e6d97be51a225d3d6194a7229f98dbce867",
+      "recipe": "https://github.com/alpinelinux/aports/tree/72f72e6d97be51a225d3d6194a7229f98dbce867/community/serd"
+    },
+    "shaderc": {
+      "installed_versions": [
+        "2026.1-r0"
+      ],
+      "aports_commit": "31b84d5dd12935af1967f90e42c2374b86f32264",
+      "recipe": "https://github.com/alpinelinux/aports/tree/31b84d5dd12935af1967f90e42c2374b86f32264/community/shaderc"
+    },
+    "sord": {
+      "installed_versions": [
+        "0.16.22-r0"
+      ],
+      "aports_commit": "15a91cfc65d2d33a82516d680631063995f3e296",
+      "recipe": "https://github.com/alpinelinux/aports/tree/15a91cfc65d2d33a82516d680631063995f3e296/community/sord"
+    },
+    "soxr": {
+      "installed_versions": [
+        "0.1.3-r7"
+      ],
+      "aports_commit": "a7ec97e438d943083c5e7ffb0c7a20b546c60d31",
+      "recipe": "https://github.com/alpinelinux/aports/tree/a7ec97e438d943083c5e7ffb0c7a20b546c60d31/community/soxr"
+    },
+    "speexdsp": {
+      "installed_versions": [
+        "1.2.1-r2"
+      ],
+      "aports_commit": "33283848034c9885d984c8e8697c645c57324938",
+      "recipe": "https://github.com/alpinelinux/aports/tree/33283848034c9885d984c8e8697c645c57324938/main/speexdsp"
+    },
+    "spirv-tools": {
+      "installed_versions": [
+        "1.4.341.0-r0"
+      ],
+      "aports_commit": "5115d4d26db3422769415dddaf4c909f8aca0017",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5115d4d26db3422769415dddaf4c909f8aca0017/main/spirv-tools"
+    },
+    "sratom": {
+      "installed_versions": [
+        "0.6.20-r0"
+      ],
+      "aports_commit": "4a87b165685f132ffe85497e83162f390475fb99",
+      "recipe": "https://github.com/alpinelinux/aports/tree/4a87b165685f132ffe85497e83162f390475fb99/community/sratom"
+    },
+    "svt-av1": {
+      "installed_versions": [
+        "4.1.0-r0"
+      ],
+      "aports_commit": "a75bcf7a688f62f2576d62a1ecfa3a1a67df6e3b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/a75bcf7a688f62f2576d62a1ecfa3a1a67df6e3b/community/svt-av1"
+    },
+    "tdb": {
+      "installed_versions": [
+        "1.4.15-r1"
+      ],
+      "aports_commit": "138cce73b696a2c7b1af3f4d4c2e7da8b643839d",
+      "recipe": "https://github.com/alpinelinux/aports/tree/138cce73b696a2c7b1af3f4d4c2e7da8b643839d/main/tdb"
+    },
+    "util-linux": {
+      "installed_versions": [
+        "2.42.3-r1"
+      ],
+      "aports_commit": "d98c55af59055e6ca60fbe36e171546918709965",
+      "recipe": "https://github.com/alpinelinux/aports/tree/d98c55af59055e6ca60fbe36e171546918709965/main/util-linux"
+    },
+    "v4l-utils": {
+      "installed_versions": [
+        "1.32.0-r1"
+      ],
+      "aports_commit": "5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1/community/v4l-utils"
+    },
+    "vidstab": {
+      "installed_versions": [
+        "1.1.1-r0"
+      ],
+      "aports_commit": "24eb3bcfeb2794b3c99bd49650c149a4f7e287b7",
+      "recipe": "https://github.com/alpinelinux/aports/tree/24eb3bcfeb2794b3c99bd49650c149a4f7e287b7/community/vidstab"
+    },
+    "vulkan-loader": {
+      "installed_versions": [
+        "1.4.347-r0"
+      ],
+      "aports_commit": "07bac49555d7efd5cf8133ae2c4f5cd4c3bb39b4",
+      "recipe": "https://github.com/alpinelinux/aports/tree/07bac49555d7efd5cf8133ae2c4f5cd4c3bb39b4/main/vulkan-loader"
+    },
+    "wayland": {
+      "installed_versions": [
+        "1.25.0-r0"
+      ],
+      "aports_commit": "5960a969742897aba03257e84f0aa40f3c1e84d6",
+      "recipe": "https://github.com/alpinelinux/aports/tree/5960a969742897aba03257e84f0aa40f3c1e84d6/main/wayland"
+    },
+    "x264": {
+      "installed_versions": [
+        "0.164.3108-r1"
+      ],
+      "aports_commit": "21efe0fb007d881e130592303c1a454434e055eb",
+      "recipe": "https://github.com/alpinelinux/aports/tree/21efe0fb007d881e130592303c1a454434e055eb/community/x264"
+    },
+    "x265": {
+      "installed_versions": [
+        "4.1-r0"
+      ],
+      "aports_commit": "d3b7a03815c4db9a1561bcad406ade4209c08145",
+      "recipe": "https://github.com/alpinelinux/aports/tree/d3b7a03815c4db9a1561bcad406ade4209c08145/main/x265"
+    },
+    "xvidcore": {
+      "installed_versions": [
+        "1.3.7-r2"
+      ],
+      "aports_commit": "2e85ba2de76e0840b9a6b1bcd1d1e1c777b56230",
+      "recipe": "https://github.com/alpinelinux/aports/tree/2e85ba2de76e0840b9a6b1bcd1d1e1c777b56230/community/xvidcore"
+    },
+    "xz": {
+      "installed_versions": [
+        "5.8.4-r0"
+      ],
+      "aports_commit": "0c088d609f9fe69eedd6b4c7f4b99cdad847c20a",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0c088d609f9fe69eedd6b4c7f4b99cdad847c20a/main/xz"
+    },
+    "zeromq": {
+      "installed_versions": [
+        "4.3.5-r2"
+      ],
+      "aports_commit": "03fe9a0a61940d07592e897e7a5983e2c7d91fff",
+      "recipe": "https://github.com/alpinelinux/aports/tree/03fe9a0a61940d07592e897e7a5983e2c7d91fff/main/zeromq"
+    },
+    "zimg": {
+      "installed_versions": [
+        "3.0.6-r0"
+      ],
+      "aports_commit": "44823d5e5cf404b0af1cd79917bc94a53114248b",
+      "recipe": "https://github.com/alpinelinux/aports/tree/44823d5e5cf404b0af1cd79917bc94a53114248b/community/zimg"
+    },
+    "zix": {
+      "installed_versions": [
+        "0.8.0-r0"
+      ],
+      "aports_commit": "50bcdef493280b1fcd5106d99ee81fd6b72fa8e2",
+      "recipe": "https://github.com/alpinelinux/aports/tree/50bcdef493280b1fcd5106d99ee81fd6b72fa8e2/community/zix"
+    },
+    "zlib": {
+      "installed_versions": [
+        "1.3.2-r1"
+      ],
+      "aports_commit": "0afa2da0e8c8051c6f8f64a7a388e5a259904245",
+      "recipe": "https://github.com/alpinelinux/aports/tree/0afa2da0e8c8051c6f8f64a7a388e5a259904245/main/zlib"
+    }
+  }
+}
