@@ -94,7 +94,10 @@ def build(tag, build_number, destination, sdk):
     if (image["Os"], image["Architecture"], labels["org.opencontainers.image.revision"],
             labels["org.opencontainers.image.version"]) != ("linux", "amd64", commit, tag):
         raise ValueError("Image platform or upstream provenance does not match the release")
-    config_digest = image["Id"].removeprefix("sha256:")
+    image_manifest = json.loads(output(
+        "docker", "buildx", "imagetools", "inspect", "--raw", pinned_image
+    ))
+    config_digest = image_manifest["config"]["digest"].removeprefix("sha256:")
     if not config_digest or output(
         "docker", "run", "--rm", "--platform", "linux/amd64", "--network", "none",
         "--entrypoint", "/usr/bin/torrserver", pinned_image, "--version",

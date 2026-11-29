@@ -5,7 +5,7 @@
 1. Sign in to UGOS on the local network as a NAS administrator. Install or update the UGOS **Docker** suite in App Center. The package declares UGOS Pro **1.21.1.0016** and Docker suite **1.21.0.0054** as conservative minimums for the first target.
 2. On a test NAS, complete developer authorization if App Center asks for it. See the separate instructions below.
 3. Download the AMD64 NASync UPK and `SHA256SUMS` for the same release. Compare the UPK's SHA-256 with the published value using your computer's file checksum utility.
-4. In UGOS **Files**, create a dedicated folder within a share that only intended administrators can access, for example `appdata/TorrServer`.
+4. In UGOS **Files**, create a dedicated folder within a share that only intended administrators can access, for example `appdata/TorrServer`. Create its `config` subfolder in Files if you plan to manage the credentials file from UGOS.
 5. Open **App Center → Manual Install**, select the UPK, and choose the dedicated data folder in the **TorrServer data folder** picker. Select the same folder for subsequent versions.
 6. Start TorrServer from **App Center** and click **TorrServer** on the UGOS desktop. It opens the upstream interface at `http://<NAS-LAN-address>:8090/`. App Center provides the service's Start and Stop controls.
 
@@ -29,7 +29,7 @@ Refresh the store, open **TorrServer**, and choose the dedicated folder when pro
 
 | Path relative to the selected folder | Purpose |
 | --- | --- |
-| `config/` | Persistent upstream state under `/opt/ts/config`. Includes `config.db` with settings and saved torrent metadata and any upstream-generated configuration or certificates. Back up this directory. |
+| `config/` | Persistent upstream state under `/opt/ts/config`. Includes `settings.json`, `config.db` with saved torrent metadata, and any upstream-generated configuration or certificates. Back up this directory. |
 | `config/accs.db` | Optional upstream HTTP Basic credentials file. It is a JSON object mapping usernames to plaintext passwords. Protect the folder and its backups. |
 | `logs/torrserver.log` | Upstream server log. |
 | `torrents/` | Drop a `.torrent` file here to use upstream's watched-folder importer. |
@@ -44,7 +44,7 @@ The standard UPK publishes only TCP 8090. It can initiate outbound peer connecti
 ## Upgrade and roll back
 
 1. Download the new UPK and verify its checksum. Keep the previous UPK and checksum.
-2. Stop TorrServer in App Center. In UGOS Files, copy the complete selected data folder to a separate backup location and label the copy with the installed UPK version. Keep the backup outside the folder passed to TorrServer.
+2. Stop TorrServer in App Center. In UGOS Files, copy the complete selected data folder to a separate backup location using an administrator account with access to the app files and label the copy with the installed UPK version. Keep the backup outside the folder passed to TorrServer.
 3. Install the newer UPK from App Center or use the Community App Store update. If prompted, pick the original dedicated data folder.
 4. Start TorrServer from App Center. Verify the version in the web UI, check that settings and the saved torrent list are intact, test credentials if enabled, and play a video from a LAN client.
 5. To roll back, stop the new package. Keep a separate copy of its data, then uninstall it in App Center. Restore the old backup into a fresh dedicated folder and manually install the previous UPK. Select the restored folder and check settings, credentials, the saved torrent list and playback.

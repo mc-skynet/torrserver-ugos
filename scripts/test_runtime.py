@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 from pathlib import Path
 import shutil
 import tempfile
@@ -23,9 +24,19 @@ def check(result):
     with tempfile.TemporaryDirectory(prefix="runtime-", dir=result.parent) as temp:
         work = Path(temp)
         data = work / "data"
-        data.mkdir()
+        for directory in ("config", "logs", "torrents", "cache"):
+            (data / directory).mkdir(parents=True)
         fixture = work / "fixture"
         fixture.mkdir()
+        dependencies = work / "test-dependencies"
+        dependencies.mkdir()
+        run(
+            "docker", "run", "--rm", "--platform", "linux/amd64",
+            "--user", f"{os.getuid()}:{os.getgid()}", "-v", f"{dependencies}:/test-dependencies", "-v", f"{ROOT / 'scripts'}:/tests:ro",
+            PYTHON_IMAGE, "python", "-m", "pip", "install", "--disable-pip-version-check",
+            "--only-binary=:all:", "--require-hashes", "--target", "/test-dependencies",
+            "-r", "/tests/test-requirements.txt",
+        )
         container_id = f"torrserver-test-{uuid.uuid4().hex[:10]}"
         compose = work / "docker-compose.yaml"
         override = work / "isolated.json"
@@ -53,7 +64,9 @@ def check(result):
                 "seed": {
                     "image": PYTHON_IMAGE, "platform": "linux/amd64", "pull_policy": "never",
                     "command": ["python", "/tests/torrent_fixture.py"],
-                    "volumes": [f"{fixture}:/fixture", f"{ROOT / 'scripts'}:/tests:ro"],
+                    "environment": {"PYTHONPATH": "/test-dependencies"},
+                    "volumes": [f"{fixture}:/fixture", f"{ROOT / 'scripts'}:/tests:ro",
+                                f"{dependencies}:/test-dependencies:ro"],
                 },
             },
             "networks": {"default": {"internal": True}},
@@ -73,6 +86,12 @@ def check(result):
                     run(*command, "start", "torrserver", cwd=work)
                 run(*command, "exec", "-T", "seed", "python", "/tests/check_http.py",
                     metadata["upstream_tag"], stage, cwd=work)
+        except Exception:
+            run(*command, "logs", "--tail", "60", cwd=work)
+            log = data / "logs/torrserver.log"
+            if os.access(log, os.R_OK):
+                print("\n".join(log.read_text(errors="replace").splitlines()[-60:]), flush=True)
+            raise
         finally:
             run(*command, "down", "--volumes", cwd=work)
 
