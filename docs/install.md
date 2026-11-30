@@ -20,7 +20,7 @@ Sign in to the [UGREEN Developer Center](https://developer.ugnas.com/) and submi
 In the **UGOS Pro Community App Store** application, open **Settings → App Sources** and add the following catalog URL.
 
 ```text
-https://raw.githubusercontent.com/maxkonoplin/torrserver-ugos/main/apps.json
+https://raw.githubusercontent.com/mc-skynet/torrserver-ugos/main/apps.json
 ```
 
 Refresh the store, open **TorrServer**, and choose the dedicated folder when prompted. To upgrade, refresh the same source and use **Update** when the store shows a higher four-part UPK version. Make the backup described below before installing the update. The catalog starts empty and lists the AMD64 build once its public download has been verified. [Community App Store catalog and source instructions](https://club.ugnas.com/forum.php?mod=viewthread&tid=6529)

@@ -14,9 +14,9 @@ tag_types:
 depend_fw_version: "1.21.1.0016"
 depend_docker_version: "1.21.0.0054"
 license_agreement_link:
-  - https://github.com/maxkonoplin/torrserver-ugos/blob/main/LICENSE
+  - https://github.com/mc-skynet/torrserver-ugos/blob/main/LICENSE
 source_code_link:
-  - https://github.com/maxkonoplin/torrserver-ugos
+  - https://github.com/mc-skynet/torrserver-ugos
 parameters:
   - key: DATA_PATH
     type: path
@@ -32,6 +32,6 @@ i18n:
     description: Stream torrents from the original TorrServer web interface.
     author: YouROK
     official: https://github.com/YouROK/TorrServer
-    help: https://github.com/maxkonoplin/torrserver-ugos
+    help: https://github.com/mc-skynet/torrserver-ugos
     publisher: Max Konoplin
-    publisher_link: https://github.com/maxkonoplin/torrserver-ugos
+    publisher_link: https://github.com/mc-skynet/torrserver-ugos

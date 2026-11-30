@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-The [successful Linux AMD64 GitHub Actions run](https://github.com/maxkonoplin/torrserver-ugos/actions/runs/46303603996) verified MatriX.152 and uploaded the checked 1.52.0.0001 assets to [the maintainer draft](https://github.com/maxkonoplin/torrserver-ugos/releases/tag/untagged-d178277f299089193c03).
+The [successful Linux AMD64 GitHub Actions run](https://github.com/mc-skynet/torrserver-ugos/actions/runs/46303603996) verified MatriX.152 and uploaded the checked 1.52.0.0001 assets to [the maintainer draft](https://github.com/mc-skynet/torrserver-ugos/releases/tag/untagged-d178277f299089193c03).
 
 | Check | Result |
 | --- | --- |
