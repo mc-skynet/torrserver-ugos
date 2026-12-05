@@ -4,7 +4,7 @@ An AMD64 NASync package for [YouROK/TorrServer](https://github.com/YouROK/TorrSe
 
 ## Release status
 
-TorrServer **MatriX.152** (UPK **1.52.0.0001**) passed the Linux AMD64 build and runtime checks, including HTTP range playback from a private test seed, authentication, and data persistence across a restart. The UPK and `SHA256SUMS` are available to repository maintainers in the draft release. Public downloads and catalog installation are pending publication. App Center on the DXP2800 displayed a signature prompt, and installation is pending device authorization. [CI run](https://github.com/mc-skynet/torrserver-ugos/actions/runs/46303603996) · [Maintainer draft](https://github.com/mc-skynet/torrserver-ugos/releases/tag/untagged-d178277f299089193c03) · [Acceptance results](docs/verification.md)
+TorrServer **MatriX.152** (UPK **1.52.0.0001**) passed the Linux AMD64 build and runtime checks, including HTTP range playback from a private test seed, authentication, and data persistence across a restart. The UPK and `SHA256SUMS` are available to repository maintainers in the draft release. Public downloads and catalog installation are pending publication. UPK 1.52.0.0001 is installed on a DXP2800 and its web interface responds (checked 2026-12-05); playback on that device has not been verified. [CI run](https://github.com/mc-skynet/torrserver-ugos/actions/runs/46303603996) · [Maintainer draft](https://github.com/mc-skynet/torrserver-ugos/releases/tag/untagged-d178277f299089193c03) · [Acceptance results](docs/verification.md)
 
 ## Installation
 
